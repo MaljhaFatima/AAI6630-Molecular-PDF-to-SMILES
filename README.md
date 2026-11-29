@@ -56,3 +56,49 @@ See [results/SUMMARY_ONLY.md](results/SUMMARY_ONLY.md) and [docs/PROJECT_STATUS.
 The team project is [MolScout](https://github.com/as-obaid/MolScout). A separate [MolCensus](https://github.com/meshivanshsinghh/MolCensus) project covers detection/recognition studies. Do not copy this entire repository into either teammate's repo. See [docs/CROSS_REPO_INTEGRATION.md](docs/CROSS_REPO_INTEGRATION.md) and the companion PR-ready ZIPs.
 
 See [Windows GitHub publishing and PR instructions](docs/GITHUB_SETUP_WINDOWS.md).
+
+
+## Individual Contributions and Results
+
+This repository documents my work on molecular structure
+extraction from scientific PDFs for AAI6630.
+
+### Implemented Work
+
+- PDF rendering and molecular detection using MolDetV2
+- DECIMER, MolGlyph, MolScribe and MolNexTR recognition
+- Crop-manifest generation and model-output integration
+- RDKit SMILES validation and reader agreement analysis
+- Molecular table extraction and scaffold enumeration
+- Paper-level evaluation and error analysis
+
+### Experimental Results
+
+| Experiment | Result |
+|---|---|
+| MolGlyph (100 BioVista crops) | 67% exact match |
+| MolNexTR (same crops) | 53% exact match |
+| MolScribe (same crops) | 48% exact match |
+| Six-PDF processing | 235 candidate regions |
+| Four-reader reference union | 63/222 paper-level matches |
+| Paper 19 assisted enumeration | 13/13 development matches |
+| Paper 19 reference overlap | 19.05% to 31.43% |
+
+The four-reader union is an optimistic evaluation,
+not a deployable system's F1 score.
+
+Paper 19 enumeration used a manually transcribed
+molecular scaffold. Its results are development
+validation, not fully automatic extraction accuracy.
+
+### GitHub Team Contributions
+
+MolScout — Stage 3 recognition and validation:
+https://github.com/as-obaid/MolScout/pull/1
+
+MolCensus — Crop-manifest compatibility bridge:
+https://github.com/meshivanshsinghh/MolCensus/pull/1
+
+Both pull requests were submitted for team review
+and integration testing.
+

@@ -28,3 +28,4 @@ venv/
 .DS_Store
 !pdf_pipeline/examples/synthetic_example.pdf
 *.zip
+*.egg-info/
