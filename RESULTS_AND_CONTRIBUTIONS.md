@@ -55,9 +55,9 @@ The parent scaffold was **manually transcribed from the source PDF drawing**, th
 
 ## 3. Precision, recall, F1, and evaluation scope
 
-The repository includes evaluation code, but this summary does not assert per-model precision, recall, or F1 values that have not yet been confirmed from the actual scoring outputs.
+The evaluation was completed using saved predictions from four molecular recognition models across six scientific PDFs. Precision, recall, and F1 were calculated using strict canonical SMILES matching against 220 distinct evaluable reference structures.
 
-To finalize a comparable scorecard, report for each model and for a pre-specified automatic selection policy:
+The following table presents the paper-level evaluation results for each model and the three-reader unanimous agreement policy. These exploratory results exclude human-assisted scaffold enumeration.
 
 | System / policy | TP | FP | FN | Precision | Recall | F1 | Evaluation unit |
 |---|---:|---:|---:|---:|---:|---:|---|
