@@ -1,0 +1,3 @@
+# Install in addition to requirements-core.txt
+# DECIMER pulls compatible TensorFlow; Colab's preinstalled TF extras may warn of conflicts.
+decimer==2.8.1

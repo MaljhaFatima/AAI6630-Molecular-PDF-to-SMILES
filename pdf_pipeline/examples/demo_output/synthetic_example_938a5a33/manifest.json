@@ -1,0 +1,19 @@
+{
+  "source_pdf": "/mnt/data/AAI6630_Sponsor_Phase2_Repo/examples/synthetic_example.pdf",
+  "pdf_sha256": "e0095f466ad7755bd77362cc187603024550f9f10cdbb88a14b18ecdc0415def",
+  "config": {
+    "backend": "decimer",
+    "dpi": 180,
+    "conf": 0.5,
+    "padding": 6,
+    "min_confidence_for_auto_accept": 0.7,
+    "claude_model": "",
+    "agent_all": false,
+    "detector_weights": "",
+    "detector_format": "pt",
+    "molscribe_checkpoint": "",
+    "device": ""
+  },
+  "config_hash": "a3d980813eeb3bb82f9275783258f3337771453666ae1e11f7195bf0d19a674a",
+  "created_or_resumed_at": "2026-11-18T05:05:38.471071+00:00"
+}

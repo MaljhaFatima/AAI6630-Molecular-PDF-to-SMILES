@@ -1,0 +1,8 @@
+{
+  "pdfs_with_exports": 1,
+  "detected_crops": 1,
+  "decimer_valid_count": 1,
+  "molscribe_valid_count": 0,
+  "review_required_count": 0,
+  "notes": "Candidate crops may not be molecules. Valid SMILES is not accuracy."
+}

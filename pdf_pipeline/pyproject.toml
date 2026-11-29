@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aai6630-pdf-smiles"
+version = "0.1.0"
+description = "Scientific PDF molecule detection, image-to-SMILES recognition, evaluation, and bounded agent review"
+requires-python = ">=3.10,<3.13"
+dependencies = ["PyMuPDF>=1.24,<2", "pillow>=10,<13", "rdkit>=2024.3", "pandas>=2.0"]
+
+[project.optional-dependencies]
+test = ["reportlab>=4.0", "pytest>=8.0"]
+
+[tool.setuptools]
+py-modules = ["ocsr_pipeline", "evaluate_detection", "evaluate_public_ocsr", "log_wandb"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

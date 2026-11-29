@@ -1,0 +1,18 @@
+name: Python unit and integration tests
+on:
+  push:
+  pull_request:
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install offline test dependencies
+        run: python -m pip install -r requirements-test.txt
+      - name: Compile Python code
+        run: python -m compileall -q ocsr_pipeline.py evaluate_detection.py evaluate_public_ocsr.py log_wandb.py
+      - name: Unit and mocked end-to-end tests
+        run: python -m pytest -q

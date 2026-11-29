@@ -1,0 +1,13 @@
+{
+  "total_detected": 1,
+  "decimer_valid": 1,
+  "molscribe_valid": 0,
+  "review_required": 0,
+  "records_with_error": 0,
+  "model_comparison_not_ground_truth": true,
+  "note": "RDKit parse validity or model agreement does not establish chemical correctness.",
+  "updated_at": "2026-11-18T05:05:38.653019+00:00",
+  "pages_total": 1,
+  "pages_with_errors": 0,
+  "source_pdf": "/mnt/data/AAI6630_Sponsor_Phase2_Repo/examples/synthetic_example.pdf"
+}

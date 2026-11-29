@@ -1,0 +1,2 @@
+Synthetic PDF - ethanol molecule example
+Synthetic data only. Detector and recognizer are mocked.

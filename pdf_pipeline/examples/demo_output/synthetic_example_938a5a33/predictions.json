@@ -1,0 +1,46 @@
+[
+  {
+    "document": "synthetic_example.pdf",
+    "document_sha256": "e0095f466ad7755bd77362cc187603024550f9f10cdbb88a14b18ecdc0415def",
+    "page": 1,
+    "molecule_id": "page_0001_mol_0001",
+    "detector": "MolDetv2-Doc",
+    "detection_confidence": 0.99,
+    "bbox_xyxy_pixels": [
+      444,
+      519,
+      956,
+      881
+    ],
+    "bbox_xyxy_pdf_points": [
+      177.6,
+      207.6,
+      382.4,
+      352.4
+    ],
+    "crop_path": "crops/page_0001_mol_0001.png",
+    "source_page_path": "pages/page_0001.png",
+    "nearby_pdf_text": "Synthetic data only. Detector and recognizer are mocked. | Synthetic PDF - ethanol molecule example",
+    "decimer_smiles": "CCO",
+    "decimer_canonical": "CCO",
+    "decimer_valid": true,
+    "decimer_seconds": 0.0,
+    "decimer_error": "",
+    "molscribe_smiles": "",
+    "molscribe_canonical": "",
+    "molscribe_valid": false,
+    "molscribe_seconds": null,
+    "molscribe_error": "",
+    "canonical_agreement": null,
+    "selected_smiles": "CCO",
+    "selected_model": "decimer",
+    "selected_valid": true,
+    "review_required": false,
+    "review_reasons": [],
+    "agent_action": "not_enabled",
+    "agent_reason": "",
+    "retry_smiles": "",
+    "retry_valid": null,
+    "status": "complete"
+  }
+]

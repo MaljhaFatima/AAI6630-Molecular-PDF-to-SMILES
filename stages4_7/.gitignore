@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.pyc
+.env
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+outputs/
+*results*/
+*.log

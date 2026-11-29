@@ -1,0 +1,7 @@
+# Minimal dependencies for offline mock integration tests (no weights downloaded)
+PyMuPDF>=1.24,<2
+pillow>=10,<13
+rdkit>=2024.3
+pandas>=2.0
+reportlab>=4.0
+pytest>=8.0

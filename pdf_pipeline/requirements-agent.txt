@@ -1,0 +1,2 @@
+# Optional external Claude API quality-control stage.
+anthropic>=0.40

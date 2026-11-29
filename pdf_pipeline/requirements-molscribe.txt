@@ -1,0 +1,2 @@
+# Optional second recognition model (can conflict with DECIMER dependencies).
+MolScribe==1.1.1

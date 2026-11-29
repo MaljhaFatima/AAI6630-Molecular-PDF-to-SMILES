@@ -1,0 +1,30 @@
+# Credentials and downloaded model checkpoints
+.env
+.env.*
+!.env.example
+*token*
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.h5
+# Large private PDFs and GT: no exception for internal data
+private/
+secrets/
+artifacts/
+outputs/
+raw_data/
+run_outputs/
+ground_truth.csv
+*.pdf
+# Notebook checkpoints
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.log
+.DS_Store
+!pdf_pipeline/examples/synthetic_example.pdf
+*.zip

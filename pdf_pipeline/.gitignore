@@ -1,0 +1,23 @@
+# Large/possibly restricted source documents and extraction outputs
+*.pdf
+!examples/synthetic_example.pdf
+input_pdfs/
+outputs/
+results/
+model_weights/
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.safetensors
+.env
+.env.*
+!.env.example
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+wandb/
+.DS_Store

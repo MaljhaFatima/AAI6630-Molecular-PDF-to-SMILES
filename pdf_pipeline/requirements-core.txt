@@ -1,0 +1,7 @@
+# Install in a fresh Python 3.10-3.12 environment / fresh Colab runtime
+PyMuPDF>=1.24,<2
+pillow>=10,<13
+ultralytics>=8.3,<9
+huggingface_hub>=0.25,<2
+rdkit>=2024.3
+pandas>=2.0

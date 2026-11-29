@@ -1,0 +1,14 @@
+# Keep internal papers, model weights, predictions and secrets out of GitHub
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+*.pt
+*.pth
+*.ckpt
+outputs/
+results/
+venvs/
+private_data/
+*.log
+*.zip
