@@ -1,5 +1,7 @@
 # AAI6630 — Molecular Data Extraction from Scientific PDFs
 
+[View my experimental results, benchmarks, and individual contributions](RESULTS_AND_CONTRIBUTIONS.md)
+
 **Independent project repository and Stage 3 contribution to MolScout.** Implements PDF rendering → molecular drawing detection → DECIMER → crop manifest → MolGlyph/MolScribe/MolNexTR → text/table context → audited enumeration → reconciliation → paper-level evaluation.
 
 This is a collection of reproducible Python components and the code used during the AAI6630 development experiments. **It is not yet a completely autonomous, validated general PDF-to-SMILES pipeline.** The trained reader models and MolDetV2 checkpoints are external dependencies. Stage 5 supports verified single-attachment rules and an explicitly **human-assisted** Paper 19 Table 9 case study.
