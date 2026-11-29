@@ -61,12 +61,15 @@ To finalize a comparable scorecard, report for each model and for a pre-specifie
 
 | System / policy | TP | FP | FN | Precision | Recall | F1 | Evaluation unit |
 |---|---:|---:|---:|---:|---:|---:|---|
-| MolGlyph | Pending | Pending | Pending | Pending | Pending | Pending | Paper-level exact SMILES |
-| MolScribe | Pending | Pending | Pending | Pending | Pending | Pending | Paper-level exact SMILES |
-| MolNexTR | Pending | Pending | Pending | Pending | Pending | Pending | Paper-level exact SMILES |
-| DECIMER | Pending | Pending | Pending | Pending | Pending | Pending | Paper-level exact SMILES |
-| Three-reader agreement policy | Pending | Pending | Pending | Pending | Pending | Pending | Paper-level exact SMILES |
+| MolGlyph | 61 | 100 | 159 | 37.89% | 27.73% | 32.02% | Paper-level exact SMILES |
+| MolScribe | 37 | 133 | 183 | 21.76% | 16.82% | 18.97% | Paper-level exact SMILES |
+| MolNexTR | 42 | 119 | 178 | 26.09% | 19.09% | 22.05% | Paper-level exact SMILES |
+| DECIMER | 27 | 143 | 193 | 15.88% | 12.27% | 13.85% | Paper-level exact SMILES |
+| Three-reader agreement policy | 32 | 13 | 188 | 71.11% | 14.55% | 24.15% | Paper-level exact SMILES |
 
+**Evaluation protocol:** Strict canonical SMILES matching across six scientific PDFs, using 220 distinct evaluable reference structures.
+
+**Important:** These results are exploratory paper-level reference-set scores, not crop-level accuracy or blind-test results. Human-assisted Paper 19 enumeration is excluded from this table.
 **Definitions:** precision = TP/(TP+FP), recall = TP/(TP+FN), F1 = 2TP/(2TP+FP+FN), with explicit rules for duplicate molecules and incomplete references. The paper-level reference coverage figures above are not substitutes for these metrics. Compare with BioMiner only after matching the reference set, unit of scoring, preprocessing, normalization, and automatic-versus-assisted conditions.
 
 **Detailed results location:** The experimental CSVs were saved in Google Drive under `AAI6630_Custom_Pipeline_Results/stages4_7/`. If `evaluation_v2/micro_scores.csv` and `evaluation_v2/paper_level_scores.csv` have been generated, verify them and add aggregate, non-sensitive score tables here. Do not upload private source PDFs, restricted datasets, credentials, or raw outputs without permission.
